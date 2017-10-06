@@ -1,6 +1,5 @@
 Welcome to the paintproject wiki!
 
-# paintproject
 Program created in JavaFx with similar functionality to the Windows Paint Program:
 
 Here is a summary of what PainProject is and what it can do:
